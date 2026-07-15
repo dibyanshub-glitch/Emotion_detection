@@ -178,7 +178,7 @@ CASCADE_PATH = os.path.join(BASE_DIR, "haarcascade_frontalface_default.xml")
 
 ## 👤 Author
 
-**Abhishek Rai**  
+**Ankit Dubey**  
 Project: Sentimental Analysis & Stress Detection  
 Enhanced to v2.0 with advanced UI, logging, and robustness improvements.
 =======
