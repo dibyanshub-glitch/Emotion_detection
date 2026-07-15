@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 😊 Emotion Detection App — v2.0
 
 A desktop application built with Python that detects human emotions in **real-time via webcam** or from **uploaded images**, using a pre-trained deep learning model.
@@ -180,3 +181,6 @@ CASCADE_PATH = os.path.join(BASE_DIR, "haarcascade_frontalface_default.xml")
 **Abhishek Rai**  
 Project: Sentimental Analysis & Stress Detection  
 Enhanced to v2.0 with advanced UI, logging, and robustness improvements.
+=======
+# Emotion_detection
+>>>>>>> 428212e87e472361dc8fa34b179472c509bc42b1
