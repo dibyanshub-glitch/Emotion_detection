@@ -1,0 +1,38 @@
+pip install tk
+pip install opencv-python
+
+pip install numpy
+
+pip install keras
+pip install Pillow
+
+pip install tensorflow
+
+
+tkinter: It is the standard GUI toolkit for Python.
+
+
+Copy code
+pip install tk
+cv2 (OpenCV): It is used for computer vision tasks.
+
+
+Copy code
+pip install opencv-python
+numpy: It is used for numerical operations.
+
+
+Copy code
+pip install numpy
+keras: It is used for deep learning.
+
+
+Copy code
+pip install keras
+PIL (Pillow): It is used for handling images.
+
+
+Copy code
+pip install Pillow
+
+pip install scikit-learn
